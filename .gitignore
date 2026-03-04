@@ -1,0 +1,28 @@
+# 운영체제
+.DS_Store
+Thumbs.db
+
+# 환경 변수
+.env
+
+# 로그
+*.log
+
+# node
+node_modules/
+
+# python
+__pycache__/
+*.pyc
+
+# 빌드 결과물
+dist/
+build/
+outputs/
+potree_data/
+uploads/
+venv/
+
+# IDE
+.vscode/
+.idea/
